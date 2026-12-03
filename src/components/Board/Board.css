@@ -1,0 +1,25 @@
+.board-container {
+  text-align: center;
+  padding: 30px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  justify-content: center;
+  margin: 25px auto;
+}
+
+.new-game {
+  padding: 12px 25px;
+  background-color: #4936a5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.new-game:hover {
+  background-color: #35257e;
+}
